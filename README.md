@@ -7,7 +7,7 @@
 **Project Title:** Smart Helmet using Arduino  
 **Student Name/Roll:** Divyanshu V (UI22EC23), Aman Kumar(UI22EC06), Harsh Kumar (UI22EC26)
 **Subject:** IoT
-**Instructor:** Dr. Kaustubh Dondge, Ms. Sejal Rathod
+**Instructor:** Dr. Kaustubh Dhondge, Ms. Sejal Rathod  
 **Submission Date:** 26 November 2025
 
 # **Table of Contents**
